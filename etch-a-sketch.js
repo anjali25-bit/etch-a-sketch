@@ -94,9 +94,7 @@ for (let j = 0; j<n; j++) {
     }
 }}
 
-
-
-//DOM elements to reset the grid
+//DOM elements to reset the grid size
 button.addEventListener ('click', function(e) {
     const inputValue = Number(gridInput.value);
     if (inputValue>=1 && inputValue <= 100) {
