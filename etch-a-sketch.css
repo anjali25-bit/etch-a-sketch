@@ -1,0 +1,40 @@
+#container {
+ display: flex;
+ flex-wrap: wrap;
+width: 900px;
+height: 900px;
+flex-shrink: 1;
+margin-top: 30px;
+}
+
+h2 {
+   text-align: center;
+}
+
+#container, .button-container {
+    display: flex;
+    flex-direction: row;
+}
+.input {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.div {
+    aspect-ratio: 1/1;
+    min-width: 0;
+    min-height: 0;
+    box-sizing: border-box;
+    border: 2px solid black;
+}
+
+.div > * {
+    flex: 0 0 33.33333%;
+}
+
+.green {
+    width: 25px;
+    margin-left: 15px;
+    height: 25px;
+    background-color: #90EE90;
+}
