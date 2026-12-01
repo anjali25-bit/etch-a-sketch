@@ -3,8 +3,10 @@ console.log("Hello World");
 const container = document.getElementById("container");
 const rainbowBtn = document.getElementById("rgbbutton");
 const button = document.querySelector(".button");
-const input = document.getElementById(gridInput);
+const input = document.getElementById("gridInput");
 const colorBtn= document.querySelector(".green");
+const colorBtn2 = document.querySelector(".blue");
+const colorBtn3 = document.querySelector(".red")
 
 let rainbowMode = false;
 let currentColor = "";
@@ -22,15 +24,33 @@ rainbowBtn.addEventListener('click', e => {
 })
 
 colorBtn.addEventListener ("click", e => {
-    if (currentColor === "#90EE90") {
+    if (currentColor === "#228B22") {
         currentColor = "";
     } else {
-        currentColor = "#90EE90";
+        currentColor = "#228B22";
         rainbowMode = false;
     }
 })
 
+colorBtn2.addEventListener ("click", e => {
+    if (currentColor === "blue") {
+        currentColor = "";
+    } else {
+        currentColor = "blue";
+        rainbowMode = false;
+    }
+})
 
+colorBtn3.addEventListener ("click", e => {
+    if (currentColor === "red") {
+        currentColor = "";
+    } else {
+        currentColor = "red";
+        rainbowMode = false;
+    }    
+})
+
+//RGB color generator
  function getRandomColor() {
     const r = Math.floor(Math.random()*256);
     const g = Math.floor(Math.random()*256);
@@ -52,22 +72,13 @@ for (let j = 0; j<n; j++) {
         div.addEventListener('mouseover', e => {
         if (rainbowMode) { 
         div.style.backgroundColor = getRandomColor();
-        } 
-        else if (currentColor !== "") {
+        } else if (currentColor !== "") {
             div.style.backgroundColor = currentColor;
-        }
-        else { 
+        } else {
             div.style.backgroundColor = "white";
-        }
-     });
-        div.addEventListener ('mouseover', e => {
-            if (currentColor !== "") {
-                div.style.backgroundColor = currentColor;
-            } else {
-                div.style.backgroundColor = "white";
-            }
-       
-        })
+         } 
+        });
+
                 container.appendChild(div);
 
     }
@@ -76,21 +87,6 @@ for (let j = 0; j<n; j++) {
 
 //RBG colour generator 
 
-
-
-//Colour hover 
-/*document.body.addEventListener('mouseover', e => {
-  let div = e.target.closest('.div');
-  if (!div) { return; }
-  div.style.backgroundColor = 'black';
-});
-
-document.body.addEventListener('mouseleave', e => {
-  let div = e.target.closest('.div');
-  if (!div) { return; }
-  div.style.backgroundColor = "#eee";
-});
-*/
 
 //DOM elements to reset the grid
 
