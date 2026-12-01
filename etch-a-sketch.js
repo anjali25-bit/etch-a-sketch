@@ -7,6 +7,7 @@ const input = document.getElementById("gridInput");
 const colorBtn= document.querySelector(".green");
 const colorBtn2 = document.querySelector(".blue");
 const colorBtn3 = document.querySelector(".red")
+const colorBtn4 = document.querySelector(".yellow");
 
 let rainbowMode = false;
 let currentColor = "";
@@ -50,6 +51,15 @@ colorBtn3.addEventListener ("click", e => {
     }    
 })
 
+colorBtn4.addEventListener ("click", e => {
+    if (currentColor === "yellow") {
+        currentColor = "";
+    } else {
+        currentColor = "yellow";
+        rainbowMode = false;
+    }
+})
+
 //RGB color generator
  function getRandomColor() {
     const r = Math.floor(Math.random()*256);
@@ -85,11 +95,8 @@ for (let j = 0; j<n; j++) {
 }}
 
 
-//RBG colour generator 
-
 
 //DOM elements to reset the grid
-
 button.addEventListener ('click', function(e) {
     const inputValue = Number(gridInput.value);
     if (inputValue>=1 && inputValue <= 100) {
