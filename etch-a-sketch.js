@@ -23,7 +23,7 @@ function resetGrid() {
     }
 }
 
-
+//Button color info below
 rainbowBtn.addEventListener('click', e => {
     rainbowMode = !rainbowMode;
 })
@@ -121,6 +121,7 @@ for (let j = 0; j<n; j++) {
         div.textContent=i+1;
         div.style.flex = `0 0 calc(100%/${n})`;
 
+    //Color hover code here
         div.addEventListener('mouseover', e => {
         if (rainbowMode) { 
         div.style.backgroundColor = getRandomColor();
