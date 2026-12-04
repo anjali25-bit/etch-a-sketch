@@ -8,6 +8,9 @@ const colorBtn= document.querySelector(".green");
 const colorBtn2 = document.querySelector(".blue");
 const colorBtn3 = document.querySelector(".red")
 const colorBtn4 = document.querySelector(".yellow");
+const colorBtn5 = document.querySelector(".orange");
+const colorBtn6 = document.querySelector(".purple");
+const eraserBtn = document.querySelector(".eraser");
 
 let rainbowMode = false;
 let currentColor = "";
@@ -56,6 +59,33 @@ colorBtn4.addEventListener ("click", e => {
         currentColor = "";
     } else {
         currentColor = "yellow";
+        rainbowMode = false;
+    }
+})
+
+colorBtn5.addEventListener ("click", e => {
+    if (currentColor === "orange") {
+        currentColor = "";
+    } else {
+        currentColor = "orange";
+        rainbowMode = false;
+    }
+})
+
+colorBtn6.addEventListener ("click", e => {
+    if (currentColor === "purple") {
+        currentColor = "";
+    } else {
+        currentColor = "purple";
+        rainbowMode = false;
+    }
+})
+
+eraserBtn.addEventListener ("click", e => {
+    if (currentColor === "white") {
+        currentColor = "";
+    }    else {
+        currentColor = "white";
         rainbowMode = false;
     }
 })
