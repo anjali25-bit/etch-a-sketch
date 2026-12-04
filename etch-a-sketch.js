@@ -118,7 +118,6 @@ for (let j = 0; j<n; j++) {
             div.style.backgroundColor = "white";
          } 
         });
-
                 container.appendChild(div);
     }
 }}
