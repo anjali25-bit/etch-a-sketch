@@ -10,6 +10,7 @@ const colorBtn3 = document.querySelector(".red")
 const colorBtn4 = document.querySelector(".yellow");
 const colorBtn5 = document.querySelector(".orange");
 const colorBtn6 = document.querySelector(".purple");
+const colorBtn7 = document.querySelector(".pink");
 const eraserBtn = document.querySelector(".eraser");
 
 let rainbowMode = false;
@@ -69,16 +70,27 @@ colorBtn5.addEventListener ("click", e => {
     } else {
         currentColor = "orange";
         rainbowMode = false;
+
     }
 })
 
 colorBtn6.addEventListener ("click", e => {
-    if (currentColor === "purple") {
-        currentColor = "";
+    if (currentColor === "purple") { //checks of color is already purple
+        currentColor = ""; //If it is, resets and clears the color 
     } else {
-        currentColor = "purple";
+        currentColor = "purple"; // if not, returns the selected color (purple)
+        rainbowMode = false; // disables rainbowMode so color can be selected and used ontop of it
+    }
+})
+
+colorBtn7.addEventListener ("click", e => {
+    if (currentColor === "pink") {
+    currentColor = "";
+    } else {
+        currentColor = "pink";
         rainbowMode = false;
     }
+    
 })
 
 eraserBtn.addEventListener ("click", e => {
@@ -124,6 +136,7 @@ for (let j = 0; j<n; j++) {
 
 //DOM elements to reset the grid size
 button.addEventListener ('click', function(e) {
+    e.preventDefault();
     const inputValue = Number(gridInput.value);
     if (inputValue>=1 && inputValue <= 100) {
         gridGen(inputValue);
