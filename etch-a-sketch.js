@@ -120,7 +120,6 @@ for (let j = 0; j<n; j++) {
         });
 
                 container.appendChild(div);
-
     }
 }}
 
