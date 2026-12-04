@@ -75,7 +75,7 @@ colorBtn5.addEventListener ("click", e => {
 })
 
 colorBtn6.addEventListener ("click", e => {
-    if (currentColor === "purple") { //checks of color is already purple
+    if (currentColor === "purple") { //checks if color is already purple
         currentColor = ""; //If it is, resets and clears the color 
     } else {
         currentColor = "purple"; // if not, returns the selected color (purple)
